@@ -162,10 +162,26 @@ print("Even numbers:", even)
 print("Odd numbers:", odd)
 
 
-num = int(input("Enter a number: "))
-if num > 0:
-    print("Positive number")
-elif num < 0:
-    print("Negative number")
+# num = int(input("Enter a number: "))
+# if num > 0:
+#     print("Positive number")
+# elif num < 0:
+#     print("Negative number")
+# else:
+#     print("The number is zero")
+
+
+total = 0
+for i in range(1, 11):
+    total += i
+print("Sum:", total)
+
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+if a > b:
+    print("Largest number:", a)
+elif b > a:
+    print("Largest number:", b)
 else:
-    print("The number is zero")
+    print("Both numbers are equal")
