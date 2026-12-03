@@ -192,10 +192,19 @@ print("Sum:", total)
 #     print(num, "x", i, "=", num * i)
 
 
+# num = int(input("Enter a number: "))
+# total = 0
+# while num > 0:
+#     digit = num % 10
+#     total += digit
+#     num //= 10
+# print("Sum of digits:", total)
+
+
 num = int(input("Enter a number: "))
-total = 0
+reverse = 0
 while num > 0:
     digit = num % 10
-    total += digit
+    reverse = reverse * 10 + digit
     num //= 10
-print("Sum of digits:", total)
+print("Reversed number:", reverse)
