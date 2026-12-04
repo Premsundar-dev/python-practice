@@ -201,10 +201,18 @@ print("Sum:", total)
 # print("Sum of digits:", total)
 
 
-num = int(input("Enter a number: "))
-reverse = 0
-while num > 0:
-    digit = num % 10
-    reverse = reverse * 10 + digit
-    num //= 10
-print("Reversed number:", reverse)
+# num = int(input("Enter a number: "))
+# reverse = 0
+# while num > 0:
+#     digit = num % 10
+#     reverse = reverse * 10 + digit
+#     num //= 10
+# print("Reversed number:", reverse)
+
+
+# num = int(input("Enter a number: "))
+# count = 0
+# while num > 0:
+#     count += 1
+#     num //= 10
+# print("Total digits:", count)
