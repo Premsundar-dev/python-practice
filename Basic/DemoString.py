@@ -218,12 +218,19 @@ print("Sum:", total)
 # print("Total digits:", count)
 
 
-year = int(input("Enter a year: "))
-if year % 400 == 0:
-    print("Leap year")
-elif year % 100 == 0:
-    print("Not a leap year")
-elif year % 4 == 0:
-    print("Leap year")
-else:
-    print("Not a leap year")
+# year = int(input("Enter a year: "))
+# if year % 400 == 0:
+#     print("Leap year")
+# elif year % 100 == 0:
+#     print("Not a leap year")
+# elif year % 4 == 0:
+#     print("Leap year")
+# else:
+#     print("Not a leap year")
+
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+c = float(input("Enter third number: "))
+average = (a + b + c) / 3
+print("Average:", average)
