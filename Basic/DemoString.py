@@ -229,8 +229,15 @@ print("Sum:", total)
 #     print("Not a leap year")
 
 
-a = float(input("Enter first number: "))
-b = float(input("Enter second number: "))
-c = float(input("Enter third number: "))
-average = (a + b + c) / 3
-print("Average:", average)
+# a = float(input("Enter first number: "))
+# b = float(input("Enter second number: "))
+# c = float(input("Enter third number: "))
+# average = (a + b + c) / 3
+# print("Average:", average)
+
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print("Before swapping:", a, b)
+a, b = b, a
+print("After swapping:", a, b)
