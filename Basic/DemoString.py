@@ -236,8 +236,16 @@ print("Sum:", total)
 # print("Average:", average)
 
 
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-print("Before swapping:", a, b)
-a, b = b, a
-print("After swapping:", a, b)
+# a = int(input("Enter first number: "))
+# b = int(input("Enter second number: "))
+# print("Before swapping:", a, b)
+# a, b = b, a
+# print("After swapping:", a, b)
+
+
+numbers = [45, 12, 67, 8, 34, 21]
+smallest = numbers[0]
+for num in numbers:
+    if num < smallest:
+        smallest = num
+print("Smallest number:", smallest)
