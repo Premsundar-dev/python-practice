@@ -243,9 +243,15 @@ print("Sum:", total)
 # print("After swapping:", a, b)
 
 
-numbers = [45, 12, 67, 8, 34, 21]
-smallest = numbers[0]
-for num in numbers:
-    if num < smallest:
-        smallest = num
-print("Smallest number:", smallest)
+# numbers = [45, 12, 67, 8, 34, 21]
+# smallest = numbers[0]
+# for num in numbers:
+#     if num < smallest:
+#         smallest = num
+# print("Smallest number:", smallest)
+
+
+radius = float(input("Enter the radius: "))
+pi = 3.14
+area = pi * radius * radius
+print("Area of circle:", area)
