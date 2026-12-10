@@ -251,7 +251,14 @@ print("Sum:", total)
 # print("Smallest number:", smallest)
 
 
-radius = float(input("Enter the radius: "))
-pi = 3.14
-area = pi * radius * radius
-print("Area of circle:", area)
+# radius = float(input("Enter the radius: "))
+# pi = 3.14
+# area = pi * radius * radius
+# print("Area of circle:", area)
+
+
+num = int(input("Enter a number: "))
+if num % 10 == 0:
+    print("Multiple of 10")
+else:
+    print("Not a multiple of 10")
