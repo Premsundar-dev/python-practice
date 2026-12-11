@@ -257,8 +257,13 @@ print("Sum:", total)
 # print("Area of circle:", area)
 
 
-num = int(input("Enter a number: "))
-if num % 10 == 0:
-    print("Multiple of 10")
-else:
-    print("Not a multiple of 10")
+# num = int(input("Enter a number: "))
+# if num % 10 == 0:
+#     print("Multiple of 10")
+# else:
+#     print("Not a multiple of 10")
+
+
+celsius = float(input("Enter temperature in Celsius: "))
+fahrenheit = (celsius * 9/5) + 32
+print("Temperature in Fahrenheit:", fahrenheit)
