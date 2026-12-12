@@ -264,6 +264,11 @@ print("Sum:", total)
 #     print("Not a multiple of 10")
 
 
-celsius = float(input("Enter temperature in Celsius: "))
-fahrenheit = (celsius * 9/5) + 32
-print("Temperature in Fahrenheit:", fahrenheit)
+# celsius = float(input("Enter temperature in Celsius: "))
+# fahrenheit = (celsius * 9/5) + 32
+# print("Temperature in Fahrenheit:", fahrenheit)
+
+
+num = int(input("Enter a number: "))
+square = num * num
+print("Square:", square)
