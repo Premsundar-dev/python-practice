@@ -269,6 +269,13 @@ print("Sum:", total)
 # print("Temperature in Fahrenheit:", fahrenheit)
 
 
+# num = int(input("Enter a number: "))
+# square = num * num
+# print("Square:", square)
+
+
 num = int(input("Enter a number: "))
-square = num * num
-print("Square:", square)
+if num % 2 == 0:
+    print("Divisible by 2")
+else:
+    print("Not divisible by 2")
