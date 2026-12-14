@@ -274,8 +274,14 @@ print("Sum:", total)
 # print("Square:", square)
 
 
+# num = int(input("Enter a number: "))
+# if num % 2 == 0:
+#     print("Divisible by 2")
+# else:
+#     print("Not divisible by 2")
+
 num = int(input("Enter a number: "))
-if num % 2 == 0:
-    print("Divisible by 2")
+if num > 100:
+    print("Greater than 100")
 else:
-    print("Not divisible by 2")
+    print("100 or less")
