@@ -280,8 +280,14 @@ print("Sum:", total)
 # else:
 #     print("Not divisible by 2")
 
-num = int(input("Enter a number: "))
-if num > 100:
-    print("Greater than 100")
-else:
-    print("100 or less")
+
+# num = int(input("Enter a number: "))
+# if num > 100:
+#     print("Greater than 100")
+# else:
+#     print("100 or less")
+
+
+km = float(input("Enter distance in kilometers: "))
+meters = km * 1000
+print("Distance in meters:", meters)
