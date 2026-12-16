@@ -288,6 +288,12 @@ print("Sum:", total)
 #     print("100 or less")
 
 
-km = float(input("Enter distance in kilometers: "))
-meters = km * 1000
-print("Distance in meters:", meters)
+# km = float(input("Enter distance in kilometers: "))
+# meters = km * 1000
+# print("Distance in meters:", meters)
+
+
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+perimeter = 2 * (length + width)
+print("Perimeter:", perimeter)
