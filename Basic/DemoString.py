@@ -299,6 +299,6 @@ print("Sum:", total)
 # print("Perimeter:", perimeter)
 
 
-name = input("Enter your name: ")
-length = len(name)
-print("Length of your name:", length)
+num = int(input("Enter a number: "))
+last_digit = num % 10
+print("Last digit:", last_digit)
